@@ -1,0 +1,18 @@
+#include <iostream>
+#include <string>
+using namespace std;
+
+struct Uredaj {
+    string oznaka;
+    int godina;
+    bool ispravan;
+};
+
+int main()
+{
+    Uredaj a = { "R07", 2024, true };
+    Uredaj b = a;
+    b.godina = 2026;
+    cout << a.godina << " " << b.godina;
+    return 0;
+}

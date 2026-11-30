@@ -1,0 +1,21 @@
+1.Inventarni broj-string
+  Naziv-string
+  Godina nabave-int
+  Ispravnost-bool
+2.1.Tip Uredaj je samo nacrt koji definira koje podatke svaki uređaj mora sadržavati, 
+	ali sam po sebi ne zauzima memoriju za konkretne podatke. 
+	Varijabla u tipa Uredaj je konkretan primjerak stvoren prema tom nacrtu koji u memoriji čuva stvarne podatke 
+	za jedan određeni uređaj.
+2.2.Zapis u.naziv označava pristup polju naziv unutar konkretne varijable u
+2.3.Svi podaci o jednom uređaju nalaze se na jednom mjestu kao cjelina, umjesto da su 
+	razbacani po nepovezanim varijablama
+A.1.oznaka i naziv su tipa string jer predstavljaju tekstualne podatke
+A.2.raspolozivi i posudeni su tipa int jer predstavljaju cijele brojeve komada opreme s kojima računamo.
+A.3.Nije potrebno spremati broj slobodnih primjeraka jer je to izvedeni podatak koji se u s
+	vakom trenutku može izračunati iz postojećih članova.
+B.1. Primjer slučaja u kojem pobjeđuje prvi natjecatelj:
+	Ulaz: A12 50 40 B08 30 35
+	Izlaz: A12 90
+B.2.U glavnom programu proširile bi se naredbe za unos 
+	kako bi se za svakog natjecatelja dodatno učitao i podatak o razredu.
+B.3.Jednom definiranu strukturu koristimo za stvaranje više varijabli.
